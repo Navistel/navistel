@@ -58,8 +58,8 @@
   </Details>
 <table>
 <tr width=400>
-<td width=200><img src="https://file.garden/aZFgsf3ch2qR4q-s/Untitled189_20261129114231.png" align="left" width=200></td>
-<td width=300 align="center">
+<td width=250><img src="https://file.garden/aZFgsf3ch2qR4q-s/Untitled189_20261129114231.png" align="left" width=200></td>
+<td width=250 align="center">
 <img src="https://file.garden/aZFgsf3ch2qR4q-s/Untitled189_20261129115205.png" width=100/>
 <img src="https://file.garden/aZFgsf3ch2qR4q-s/Untitled189_202611291152051.png" width=100/>
 <img src="https://file.garden/aZFgsf3ch2qR4q-s/Untitled189_202611291152052.png" width=100/><br>
