@@ -58,12 +58,33 @@
   </Details>
 <table>
 <tr width=400>
-<td width=250><img src="https://file.garden/aZFgsf3ch2qR4q-s/Untitled189_20261129114231.png" align="left" width=200></td>
+<td width=250><img src="https://file.garden/aZFgsf3ch2qR4q-s/Untitled189_20261129114231.png" width=200></td>
 <td width=250 align="center">
 <img src="https://file.garden/aZFgsf3ch2qR4q-s/Untitled189_20261129115205.png" width=100/>
 <img src="https://file.garden/aZFgsf3ch2qR4q-s/Untitled189_202611291152051.png" width=100/>
 <img src="https://file.garden/aZFgsf3ch2qR4q-s/Untitled189_202611291152052.png" width=100/><br>
 <p align=center>୨୧ ⏔⏔⏔♡⏔⏔⏔ ୨୧</p>
+</td>
+</tr>
+<tr>
+ <td width=250 align="center">
+<Details>
+    <Summary>$\color{#605033}{\text{ㅤㅤㅤLink Directory !! }}$</Summary>
+    <sup>$\color{#5cd2b5}{\text{ㅤㅤㅤFam : }}$ 
+      <a href="https://github.com/fashlon">Karina.</a>
+      <a href="https://github.com/veiledscholar">Aven.</a>
+      <a href="https://github.com/naibluver">Zai.</a>
+      <a href="https://github.com/DASElN">Cal.</a>
+      <a href="https://github.com/venzqs">Ven.</a>
+      <a href="https://github.com/thefa1thful">Rae.</a>
+      <a href="https://github.com/Irrationally-Golden">Mir.</a>
+      <a href="https://github.com/Al3excx">Alex.</a>
+      <a href="https://github.com/NARUMlGEN">Naru.</a>
+      <a href="https://github.com/Zuuha">Zuha.</a>
+           </sup><br>
+<p align=center>୨୧ ⏔⏔⏔♡⏔⏔⏔ ୨୧</p>
+</td>
+<td width=250><img src="https://file.garden/aZFgsf3ch2qR4q-s/Untitled189_20261130003256.png" width=200></td>
 </tr>
   </table><br>
  </div>
