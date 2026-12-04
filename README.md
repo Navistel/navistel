@@ -1,6 +1,6 @@
 <div align=center>
  <img src="https://komarev.com/ghpvc/?username=Ivanddal&style=for-the-badge&label=Shapes&color=c75087"></br>
-<img src="https://file.garden/aZFgsf3ch2qR4q-s/Untitled188_20261129112223.png" width=500></br>
+<img src="https://file.garden/aZFgsf3ch2qR4q-s/Untitled188_20261129112223.png" width=537></br>
  
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=boogaloo&size=12&duration=4000&pause=800&multiline=true&height=99&color=c75087&center=true&lines="I+don't+care+if+we're+the+same+gender,+do+you+hear+me?;I+fell+in+love+with+you+for+who+you+are")](https://git.io/typing-svg)
 
