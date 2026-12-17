@@ -7,9 +7,9 @@
        ㅤㅤㅤ</br>
    <div align=center>
        <img src="https://file.garden/aZFgsf3ch2qR4q-s/Untitled82_20261210213244.png" width=400px></br>
-       <sub> ㅤㅤ He/Any.⏔♡⊱Semi-Verbal⋆⁺ ㅤㅤ </sub><br>
-       <sub> ㅤㅤ ꒰9teen꒱་༘‎۶ৎBusy @ Uni.˚𝄞|| ㅤㅤ </sub><br>
-       <sub> ㅤㅤ C+H˚ʚ♡ɞ˚int freely(˶˃ ᵕ ˂˶).ᐟ ㅤㅤ </sub><br><br>
+       <sub>$\color{#dc81df}{\text{ ㅤㅤ He/Any.⏔♡⊱Semi-Verbal⋆⁺ ㅤㅤ }}$</sub><br>
+       <sub>$\color{#cd85e1}{\text{ ㅤㅤ ꒰9teen꒱་༘‎۶ৎBusy @ Uni.˚𝄞|| ㅤㅤ }}$</sub><br>
+       <sub>$\color{#8e8eee}{\text{ ㅤㅤ C+H˚ʚ♡ɞ˚int freely(˶˃ ᵕ ˂˶).ᐟ ㅤㅤ }}$</sub><br><br>
      <table>
        <tr>
          <td>
@@ -20,8 +20,8 @@
        </tr>
      </table>
      <Details>
-    <Summary>$\color{#911654}{\text{♡}}$</Summary>
-    <sup>$\color{#c72887}{\text{૮ ˶ᵔ ᵕ ᵔ˶ ა}}$<br> 
+    <Summary>$\color{#cd85e1}{\text{♡}}$</Summary>
+    <sup>$\color{#cbcccd}{\text{૮ ˶ᵔ ᵕ ᵔ˶ ა}}$<br> 
       <a href="https://github.com/fashlon">Karina.</a>
       <a href="https://github.com/veiledscholar">Aven.</a>
       <a href="https://github.com/naibluver">Zai.</a>
@@ -48,7 +48,7 @@
       <a href="https://github.com/out-llaw">Miles.</a>
       <a href="https://github.com/TWXSTEDS41NT">Ink.</a>
     </sup><br><br>
-    <sup>$\color{#ffbaf6}{\text{Thanks to }}$ 
+    <sup>$\color{#cbcccd}{\text{Thanks to }}$ 
       <a href="https://github.com/pt-walk-of-fame">PT walk of fame.</a>
       <a href="https://github.com/title-town">Title town.</a>
       <a href="https://github.com/compliment-town">Compliment town.</a><br>
@@ -57,7 +57,7 @@
     </sup><br>
   </Details>
    <Details>
-    <Summary>$\color{#911654}{\text{☆}}$</Summary> 
+    <Summary>$\color{#cd85e1}{\text{☆}}$</Summary> 
       <sup><a href="https://fluffle.cc/zycalderaeta">Fam.</a>
       <a href="https://fluffle.cc/matthateclub">MHC.</a><br>
       <a href="https://fluffle.cc/trulyhaikaveh">Haikaveh.</a>
