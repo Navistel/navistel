@@ -8,7 +8,7 @@
    <div align=center>
        <img src="https://file.garden/aZFgsf3ch2qR4q-s/Untitled82_20261210213244.png" width=400px></br>
        <sub>$\color{#dc81df}{\text{ ㅤㅤ He/Any.⏔♡⊱Semi-Verbal⋆⁺ ㅤㅤ }}$</sub><br>
-       <sub>$\color{#cd85e1}{\text{ ㅤㅤ ꒰9teen꒱་༘‎۶ৎBusy @ Uni.˚𝄞|| ㅤㅤ }}$</sub><br>
+       <sub>$\color{#b78ae5}{\text{ ㅤㅤ ꒰9teen꒱་༘‎۶ৎBusy @ Uni.˚𝄞|| ㅤㅤ }}$</sub><br>
        <sub>$\color{#8e8eee}{\text{ ㅤㅤ C+H˚ʚ♡ɞ˚int freely(˶˃ ᵕ ˂˶).ᐟ ㅤㅤ }}$</sub><br><br>
      <table>
        <tr>
